@@ -1,0 +1,1158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>APEX SPORT — Performance Gear</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,700;0,900;1,700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       NAVIGATION
+  ═══════════════════════════════════════════════════════════ -->
+  <nav class="nav" id="nav">
+    <div class="nav__logo">
+      <span class="nav__logo-mark">⬡</span>
+      <span class="nav__logo-text">APEX SPORT</span>
+    </div>
+    <ul class="nav__links">
+      <li><a href="#running">Running</a></li>
+      <li><a href="#hiking">Hiking</a></li>
+      <li><a href="#cycling">Cycling</a></li>
+      <li><a href="#compare">Compare</a></li>
+      <li><a href="#journal">Journal</a></li>
+    </ul>
+    <div class="nav__actions">
+      <button class="nav__icon" aria-label="Search">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+      </button>
+      <button class="nav__icon" aria-label="Account">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+      </button>
+      <button class="nav__cart" aria-label="Cart">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+        <span class="nav__cart-count">0</span>
+      </button>
+      <button class="nav__hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <button class="mobile-menu__close" id="mobileClose">✕</button>
+    <ul>
+      <li><a href="#running">Running</a></li>
+      <li><a href="#hiking">Hiking</a></li>
+      <li><a href="#cycling">Cycling</a></li>
+      <li><a href="#compare">Compare</a></li>
+      <li><a href="#journal">Journal</a></li>
+    </ul>
+  </div>
+  <div class="mobile-menu__overlay" id="menuOverlay"></div>
+
+  <main>
+
+    <!-- ═══════════════════════════════════════════════════════════
+         HERO — FULL-SCREEN
+    ═══════════════════════════════════════════════════════════ -->
+    <section class="hero">
+      <div class="hero__video-wrap">
+        <!-- Gradient fallback visible until video loads -->
+        <div class="hero__video-bg"></div>
+        <video class="hero__video" autoplay muted loop playsinline preload="auto">
+          <source src="assets/videos/Behind%20The%20Design%20Fast%20Silhouette%20-%20Nike%20Running%20(720p%2C%20h264).mp4" type="video/mp4" />
+        </video>
+        <!-- Dark cinematic overlay so text stays legible -->
+        <div class="hero__video-overlay"></div>
+        <div class="hero__noise"></div>
+      </div>
+      <div class="hero__content">
+        <p class="hero__eyebrow">Spring / Summer 2026</p>
+        <h1 class="hero__headline">
+          Built for the<br />
+          <em>relentless.</em>
+        </h1>
+        <p class="hero__sub">Performance apparel and gear engineered for every discipline.</p>
+        <div class="hero__cta-group">
+          <a href="#running" class="btn btn--primary">Explore Now</a>
+          <a href="#compare" class="btn btn--ghost">Compare Gear</a>
+        </div>
+      </div>
+      <div class="hero__scroll-hint">
+        <span>Scroll</span>
+        <div class="hero__scroll-line"></div>
+      </div>
+      <!-- sport tabs -->
+      <div class="hero__sport-tabs">
+        <button class="sport-tab active" data-sport="running">Running</button>
+        <button class="sport-tab" data-sport="hiking">Hiking</button>
+        <button class="sport-tab" data-sport="cycling">Cycling</button>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════════
+         SPORT SECTION 1 — RUNNING
+         Pattern: Video banner → product grid (sportsshoes.com style)
+    ═══════════════════════════════════════════════════════════ -->
+    <section class="sport-section" id="running">
+
+      <!-- video banner -->
+      <div class="sport-video" data-sport-color="#c8f0dc">
+        <div class="sport-video__media sport-video__media--running">
+          <video class="sport-video__video" autoplay muted loop playsinline preload="auto">
+            <source src="assets/videos/Nike%20Zoom%20Pegasus%20Turbo%20-%20Nike%20Running%20(360p%2C%20h264).mp4" type="video/mp4" />
+          </video>
+          <div class="sport-video__overlay"></div>
+        </div>
+        <div class="sport-video__content">
+          <p class="sport-video__label">Category 01</p>
+          <h2 class="sport-video__title">Running</h2>
+          <p class="sport-video__desc">
+            Fast fabrics. Precision fit. From track sessions to ultras —
+            gear that disappears and lets you focus on the mile ahead.
+          </p>
+          <a href="#" class="btn btn--outline-light">Shop Running</a>
+        </div>
+        <div class="sport-video__stats">
+          <div class="stat"><span class="stat__num">48</span><span class="stat__label">Products</span></div>
+          <div class="stat"><span class="stat__num">12</span><span class="stat__label">New In</span></div>
+          <div class="stat"><span class="stat__num">5★</span><span class="stat__label">Avg. Rating</span></div>
+        </div>
+      </div>
+
+      <!-- product grid -->
+      <div class="product-grid" id="runningProducts">
+        <div class="product-grid__header">
+          <h3 class="product-grid__title">Featured Running Gear</h3>
+          <div class="product-grid__filters">
+            <button class="filter-btn active">All</button>
+            <button class="filter-btn">Shoes</button>
+            <button class="filter-btn">Apparel</button>
+            <button class="filter-btn">Accessories</button>
+          </div>
+        </div>
+        <div class="product-grid__items">
+
+          <!-- Product card with flip effect (roa-hiking.com style) -->
+          <div class="product-card" data-category="shoes">
+            <div class="product-card__flip">
+              <div class="product-card__front">
+                <div class="product-card__img-wrap">
+                  <div class="product-card__img product-card__img--run-1"></div>
+                  <div class="product-card__badge">New In</div>
+                  <button class="product-card__quick-view">Quick View</button>
+                </div>
+              </div>
+              <div class="product-card__back">
+                <div class="product-card__img product-card__img--run-1-alt"></div>
+                <div class="product-card__back-info">
+                  <p class="product-card__tech">Responsive foam midsole · Carbon plate · 4mm stack</p>
+                  <ul class="product-card__features">
+                    <li>Engineered mesh upper</li>
+                    <li>Adaptive heel counter</li>
+                    <li>Wet-grip outsole</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+            <div class="product-card__info">
+              <div class="product-card__meta">
+                <span class="product-card__sport">Running / Road</span>
+                <div class="product-card__colors">
+                  <span class="color-dot" style="background:#1a1a1a" data-color="Onyx"></span>
+                  <span class="color-dot" style="background:#e8e0d5" data-color="Oat"></span>
+                  <span class="color-dot active" style="background:#4a7c59" data-color="Forest"></span>
+                </div>
+              </div>
+              <h4 class="product-card__name">Eliot Race Pro</h4>
+              <div class="product-card__pricing">
+                <span class="product-card__price">$189</span>
+                <div class="product-card__sizes">
+                  <span>US 7</span><span>8</span><span>9</span><span class="sold-out">10</span><span>11</span>
+                </div>
+              </div>
+              <button class="btn btn--add-cart">Add to Cart</button>
+            </div>
+          </div>
+
+          <div class="product-card" data-category="apparel">
+            <div class="product-card__flip">
+              <div class="product-card__front">
+                <div class="product-card__img-wrap">
+                  <div class="product-card__img product-card__img--run-2"></div>
+                  <button class="product-card__quick-view">Quick View</button>
+                </div>
+              </div>
+              <div class="product-card__back">
+                <div class="product-card__img product-card__img--run-2-alt"></div>
+                <div class="product-card__back-info">
+                  <p class="product-card__tech">104g · Recycled nylon · 4-way stretch</p>
+                  <ul class="product-card__features">
+                    <li>3″ split hem</li>
+                    <li>Inner brief liner</li>
+                    <li>Secure zip pocket</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+            <div class="product-card__info">
+              <div class="product-card__meta">
+                <span class="product-card__sport">Running / Track</span>
+                <div class="product-card__colors">
+                  <span class="color-dot" style="background:#1e3a5f" data-color="Navy"></span>
+                  <span class="color-dot active" style="background:#f5f0e8" data-color="Ivory"></span>
+                </div>
+              </div>
+              <h4 class="product-card__name">Twilight Split Short</h4>
+              <div class="product-card__pricing">
+                <span class="product-card__price">$68</span>
+                <div class="product-card__sizes">
+                  <span>XS</span><span>S</span><span class="active">M</span><span>L</span><span>XL</span>
+                </div>
+              </div>
+              <button class="btn btn--add-cart">Add to Cart</button>
+            </div>
+          </div>
+
+          <div class="product-card" data-category="apparel">
+            <div class="product-card__flip">
+              <div class="product-card__front">
+                <div class="product-card__img-wrap">
+                  <div class="product-card__img product-card__img--run-3"></div>
+                  <div class="product-card__badge product-card__badge--sale">−15%</div>
+                  <button class="product-card__quick-view">Quick View</button>
+                </div>
+              </div>
+              <div class="product-card__back">
+                <div class="product-card__img product-card__img--run-3-alt"></div>
+                <div class="product-card__back-info">
+                  <p class="product-card__tech">Merino blend · Flatlock seams · Anti-odor</p>
+                  <ul class="product-card__features">
+                    <li>Reflective piping</li>
+                    <li>Thumbhole cuffs</li>
+                    <li>Chest pocket</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+            <div class="product-card__info">
+              <div class="product-card__meta">
+                <span class="product-card__sport">Running / Long Distance</span>
+                <div class="product-card__colors">
+                  <span class="color-dot active" style="background:#2c1810" data-color="Espresso"></span>
+                  <span class="color-dot" style="background:#c4a882" data-color="Tobacco"></span>
+                </div>
+              </div>
+              <h4 class="product-card__name">Harrier Long Sleeve</h4>
+              <div class="product-card__pricing">
+                <span class="product-card__price">$112</span>
+                <span class="product-card__price-orig">$132</span>
+              </div>
+              <button class="btn btn--add-cart">Add to Cart</button>
+            </div>
+          </div>
+
+          <div class="product-card" data-category="accessories">
+            <div class="product-card__flip">
+              <div class="product-card__front">
+                <div class="product-card__img-wrap">
+                  <div class="product-card__img product-card__img--run-4"></div>
+                  <button class="product-card__quick-view">Quick View</button>
+                </div>
+              </div>
+              <div class="product-card__back">
+                <div class="product-card__img product-card__img--run-4-alt"></div>
+                <div class="product-card__back-info">
+                  <p class="product-card__tech">Merino wool blend · Seamless knit</p>
+                  <ul class="product-card__features">
+                    <li>Low-cut profile</li>
+                    <li>No-slip cuff</li>
+                    <li>Pack of 2</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+            <div class="product-card__info">
+              <div class="product-card__meta">
+                <span class="product-card__sport">Running / Accessories</span>
+                <div class="product-card__colors">
+                  <span class="color-dot active" style="background:#1e3a5f" data-color="Navy"></span>
+                  <span class="color-dot" style="background:#fff" style="border:1px solid #ccc" data-color="White"></span>
+                </div>
+              </div>
+              <h4 class="product-card__name">Speed Crew Sock</h4>
+              <div class="product-card__pricing">
+                <span class="product-card__price">$25</span>
+              </div>
+              <button class="btn btn--add-cart">Add to Cart</button>
+            </div>
+          </div>
+
+        </div>
+        <div class="product-grid__cta">
+          <a href="#" class="btn btn--secondary">View All Running →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════════
+         SPORT SECTION 2 — HIKING
+    ═══════════════════════════════════════════════════════════ -->
+    <section class="sport-section sport-section--alt" id="hiking">
+
+      <div class="sport-video" data-sport-color="#e8dfd0">
+        <div class="sport-video__media sport-video__media--hiking">
+          <video class="sport-video__video" autoplay muted loop playsinline preload="auto">
+            <source src="assets/videos/hiking-stock-video.mp4" type="video/mp4" />
+          </video>
+          <div class="sport-video__overlay"></div>
+        </div>
+        <div class="sport-video__content sport-video__content--right">
+          <p class="sport-video__label">Category 02</p>
+          <h2 class="sport-video__title">Hiking</h2>
+          <p class="sport-video__desc">
+            Rugged terrain demands purposeful design. Lightweight, durable,
+            and built to handle whatever the mountain throws at you.
+          </p>
+          <a href="#" class="btn btn--outline-light">Shop Hiking</a>
+        </div>
+        <div class="sport-video__stats sport-video__stats--right">
+          <div class="stat"><span class="stat__num">36</span><span class="stat__label">Products</span></div>
+          <div class="stat"><span class="stat__num">8</span><span class="stat__label">New In</span></div>
+          <div class="stat"><span class="stat__num">4.9★</span><span class="stat__label">Avg. Rating</span></div>
+        </div>
+      </div>
+
+      <div class="product-grid" id="hikingProducts">
+        <div class="product-grid__header">
+          <h3 class="product-grid__title">Featured Hiking Gear</h3>
+          <div class="product-grid__filters">
+            <button class="filter-btn active">All</button>
+            <button class="filter-btn">Footwear</button>
+            <button class="filter-btn">Apparel</button>
+            <button class="filter-btn">Accessories</button>
+          </div>
+        </div>
+        <div class="product-grid__items">
+
+          <div class="product-card" data-category="footwear">
+            <div class="product-card__flip">
+              <div class="product-card__front">
+                <div class="product-card__img-wrap">
+                  <div class="product-card__img product-card__img--hike-1"></div>
+                  <div class="product-card__badge">Best Seller</div>
+                  <button class="product-card__quick-view">Quick View</button>
+                </div>
+              </div>
+              <div class="product-card__back">
+                <div class="product-card__img product-card__img--hike-1-alt"></div>
+                <div class="product-card__back-info">
+                  <p class="product-card__tech">GORE-TEX® · Vibram® Outsole · B1 last</p>
+                  <ul class="product-card__features">
+                    <li>Waterproof membrane</li>
+                    <li>Ortholite footbed</li>
+                    <li>Rock plate protection</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+            <div class="product-card__info">
+              <div class="product-card__meta">
+                <span class="product-card__sport">Hiking / Trail</span>
+                <div class="product-card__colors">
+                  <span class="color-dot active" style="background:#7a6a52" data-color="Beige"></span>
+                  <span class="color-dot" style="background:#2d4a1e" data-color="Forest"></span>
+                  <span class="color-dot" style="background:#1a1a1a" data-color="Black"></span>
+                </div>
+              </div>
+              <h4 class="product-card__name">Cingino GTX Mid</h4>
+              <div class="product-card__pricing">
+                <span class="product-card__price">$249</span>
+              </div>
+              <button class="btn btn--add-cart">Add to Cart</button>
+            </div>
+          </div>
+
+          <div class="product-card" data-category="apparel">
+            <div class="product-card__flip">
+              <div class="product-card__front">
+                <div class="product-card__img-wrap">
+                  <div class="product-card__img product-card__img--hike-2"></div>
+                  <div class="product-card__badge">New In</div>
+                  <button class="product-card__quick-view">Quick View</button>
+                </div>
+              </div>
+              <div class="product-card__back">
+                <div class="product-card__img product-card__img--hike-2-alt"></div>
+                <div class="product-card__back-info">
+                  <p class="product-card__tech">Garment-dyed nylon · 20D ripstop · DWR</p>
+                  <ul class="product-card__features">
+                    <li>Packable hood</li>
+                    <li>Underarm venting</li>
+                    <li>Chest + hip pockets</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+            <div class="product-card__info">
+              <div class="product-card__meta">
+                <span class="product-card__sport">Hiking / Outerwear</span>
+                <div class="product-card__colors">
+                  <span class="color-dot active" style="background:#3a4a2a" data-color="Olive"></span>
+                  <span class="color-dot" style="background:#1a1a1a" data-color="Black"></span>
+                </div>
+              </div>
+              <h4 class="product-card__name">Nylon Hooded Jacket</h4>
+              <div class="product-card__pricing">
+                <span class="product-card__price">$320</span>
+              </div>
+              <button class="btn btn--add-cart">Add to Cart</button>
+            </div>
+          </div>
+
+          <div class="product-card" data-category="apparel">
+            <div class="product-card__flip">
+              <div class="product-card__front">
+                <div class="product-card__img-wrap">
+                  <div class="product-card__img product-card__img--hike-3"></div>
+                  <button class="product-card__quick-view">Quick View</button>
+                </div>
+              </div>
+              <div class="product-card__back">
+                <div class="product-card__img product-card__img--hike-3-alt"></div>
+                <div class="product-card__back-info">
+                  <p class="product-card__tech">Polartec® fleece · Quilted panels · Recycled</p>
+                  <ul class="product-card__features">
+                    <li>Full-zip design</li>
+                    <li>Zippered pockets</li>
+                    <li>Stretch side panels</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+            <div class="product-card__info">
+              <div class="product-card__meta">
+                <span class="product-card__sport">Hiking / Mid Layer</span>
+                <div class="product-card__colors">
+                  <span class="color-dot active" style="background:#9a9a9a" data-color="Grey"></span>
+                  <span class="color-dot" style="background:#1a1a1a" data-color="Black"></span>
+                </div>
+              </div>
+              <h4 class="product-card__name">Quilted Fleece Jacket</h4>
+              <div class="product-card__pricing">
+                <span class="product-card__price">$285</span>
+              </div>
+              <button class="btn btn--add-cart">Add to Cart</button>
+            </div>
+          </div>
+
+          <div class="product-card" data-category="accessories">
+            <div class="product-card__flip">
+              <div class="product-card__front">
+                <div class="product-card__img-wrap">
+                  <div class="product-card__img product-card__img--hike-4"></div>
+                  <button class="product-card__quick-view">Quick View</button>
+                </div>
+              </div>
+              <div class="product-card__back">
+                <div class="product-card__img product-card__img--hike-4-alt"></div>
+                <div class="product-card__back-info">
+                  <p class="product-card__tech">Silnylon · 40g ultralight</p>
+                  <ul class="product-card__features">
+                    <li>Waterproof zipper</li>
+                    <li>Detachable strap</li>
+                    <li>Internal organizer</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+            <div class="product-card__info">
+              <div class="product-card__meta">
+                <span class="product-card__sport">Hiking / Accessories</span>
+                <div class="product-card__colors">
+                  <span class="color-dot active" style="background:#9a9a9a" data-color="Grey"></span>
+                </div>
+              </div>
+              <h4 class="product-card__name">Sil Sacoche</h4>
+              <div class="product-card__pricing">
+                <span class="product-card__price">$95</span>
+              </div>
+              <button class="btn btn--add-cart">Add to Cart</button>
+            </div>
+          </div>
+
+        </div>
+        <div class="product-grid__cta">
+          <a href="#" class="btn btn--secondary">View All Hiking →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════════
+         SPORT SECTION 3 — CYCLING
+    ═══════════════════════════════════════════════════════════ -->
+    <section class="sport-section" id="cycling">
+
+      <div class="sport-video" data-sport-color="#d0dce8">
+        <div class="sport-video__media sport-video__media--cycling">
+          <video class="sport-video__video" autoplay muted loop playsinline preload="auto">
+            <source src="assets/videos/cycling-stock-video.mp4" type="video/mp4" />
+          </video>
+          <div class="sport-video__overlay"></div>
+        </div>
+        <div class="sport-video__content">
+          <p class="sport-video__label">Category 03</p>
+          <h2 class="sport-video__title">Cycling</h2>
+          <p class="sport-video__desc">
+            Aerodynamics meet artistry. Race-proven fabrics and geometry-
+            specific construction for every rider, every discipline.
+          </p>
+          <a href="#" class="btn btn--outline-light">Shop Cycling</a>
+        </div>
+        <div class="sport-video__stats">
+          <div class="stat"><span class="stat__num">52</span><span class="stat__label">Products</span></div>
+          <div class="stat"><span class="stat__num">14</span><span class="stat__label">New In</span></div>
+          <div class="stat"><span class="stat__num">4.8★</span><span class="stat__label">Avg. Rating</span></div>
+        </div>
+      </div>
+
+      <div class="product-grid" id="cyclingProducts">
+        <div class="product-grid__header">
+          <h3 class="product-grid__title">Featured Cycling Gear</h3>
+          <div class="product-grid__filters">
+            <button class="filter-btn active">All</button>
+            <button class="filter-btn">Jerseys</button>
+            <button class="filter-btn">Bibs</button>
+            <button class="filter-btn">Helmets</button>
+            <button class="filter-btn">Shoes</button>
+          </div>
+        </div>
+        <div class="product-grid__items">
+
+          <div class="product-card" data-category="jerseys">
+            <div class="product-card__flip">
+              <div class="product-card__front">
+                <div class="product-card__img-wrap">
+                  <div class="product-card__img product-card__img--cycle-1"></div>
+                  <div class="product-card__badge">Pro</div>
+                  <button class="product-card__quick-view">Quick View</button>
+                </div>
+              </div>
+              <div class="product-card__back">
+                <div class="product-card__img product-card__img--cycle-1-alt"></div>
+                <div class="product-card__back-info">
+                  <p class="product-card__tech">Italian lycra · UPF 50+ · Aerodynamic cut</p>
+                  <ul class="product-card__features">
+                    <li>3 rear pockets</li>
+                    <li>Hidden ZIP</li>
+                    <li>Silicone gripper hem</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+            <div class="product-card__info">
+              <div class="product-card__meta">
+                <span class="product-card__sport">Cycling / Road</span>
+                <div class="product-card__colors">
+                  <span class="color-dot active" style="background:#0a2463" data-color="Deep Blue"></span>
+                  <span class="color-dot" style="background:#1a1a1a" data-color="Black"></span>
+                </div>
+              </div>
+              <h4 class="product-card__name">Aero Race Jersey</h4>
+              <div class="product-card__pricing">
+                <span class="product-card__price">$145</span>
+              </div>
+              <button class="btn btn--add-cart">Add to Cart</button>
+            </div>
+          </div>
+
+          <div class="product-card" data-category="bibs">
+            <div class="product-card__flip">
+              <div class="product-card__front">
+                <div class="product-card__img-wrap">
+                  <div class="product-card__img product-card__img--cycle-2"></div>
+                  <button class="product-card__quick-view">Quick View</button>
+                </div>
+              </div>
+              <div class="product-card__back">
+                <div class="product-card__img product-card__img--cycle-2-alt"></div>
+                <div class="product-card__back-info">
+                  <p class="product-card__tech">8-panel construction · 4D chamois · Italian knit</p>
+                  <ul class="product-card__features">
+                    <li>Mesh bib straps</li>
+                    <li>Flatlock stitching</li>
+                    <li>500km+ rated chamois</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+            <div class="product-card__info">
+              <div class="product-card__meta">
+                <span class="product-card__sport">Cycling / Road</span>
+                <div class="product-card__colors">
+                  <span class="color-dot active" style="background:#1a1a1a" data-color="Black"></span>
+                </div>
+              </div>
+              <h4 class="product-card__name">Pro Bib Short</h4>
+              <div class="product-card__pricing">
+                <span class="product-card__price">$195</span>
+              </div>
+              <button class="btn btn--add-cart">Add to Cart</button>
+            </div>
+          </div>
+
+          <div class="product-card" data-category="helmets">
+            <div class="product-card__flip">
+              <div class="product-card__front">
+                <div class="product-card__img-wrap">
+                  <div class="product-card__img product-card__img--cycle-3"></div>
+                  <div class="product-card__badge">Editor's Pick</div>
+                  <button class="product-card__quick-view">Quick View</button>
+                </div>
+              </div>
+              <div class="product-card__back">
+                <div class="product-card__img product-card__img--cycle-3-alt"></div>
+                <div class="product-card__back-info">
+                  <p class="product-card__tech">Koroyd® core · MIPS · 18 vents</p>
+                  <ul class="product-card__features">
+                    <li>In-mold construction</li>
+                    <li>Adjustable retention</li>
+                    <li>Integrated eyewear dock</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+            <div class="product-card__info">
+              <div class="product-card__meta">
+                <span class="product-card__sport">Cycling / Safety</span>
+                <div class="product-card__colors">
+                  <span class="color-dot active" style="background:#f5f0e8" data-color="White"></span>
+                  <span class="color-dot" style="background:#1a1a1a" data-color="Black"></span>
+                  <span class="color-dot" style="background:#c0392b" data-color="Red"></span>
+                </div>
+              </div>
+              <h4 class="product-card__name">Evade MIPS Helmet</h4>
+              <div class="product-card__pricing">
+                <span class="product-card__price">$299</span>
+              </div>
+              <button class="btn btn--add-cart">Add to Cart</button>
+            </div>
+          </div>
+
+          <div class="product-card" data-category="shoes">
+            <div class="product-card__flip">
+              <div class="product-card__front">
+                <div class="product-card__img-wrap">
+                  <div class="product-card__img product-card__img--cycle-4"></div>
+                  <button class="product-card__quick-view">Quick View</button>
+                </div>
+              </div>
+              <div class="product-card__back">
+                <div class="product-card__img product-card__img--cycle-4-alt"></div>
+                <div class="product-card__back-info">
+                  <p class="product-card__tech">Carbon sole · Boa® Li2 · Narrow last</p>
+                  <ul class="product-card__features">
+                    <li>SPD-SL compatible</li>
+                    <li>Power transfer optimized</li>
+                    <li>Speedplay adaptor</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+            <div class="product-card__info">
+              <div class="product-card__meta">
+                <span class="product-card__sport">Cycling / Road Shoes</span>
+                <div class="product-card__colors">
+                  <span class="color-dot active" style="background:#1a1a1a" data-color="Black"></span>
+                  <span class="color-dot" style="background:#f5f0e8" data-color="White"></span>
+                </div>
+              </div>
+              <h4 class="product-card__name">S-Works Recon Carbon</h4>
+              <div class="product-card__pricing">
+                <span class="product-card__price">$389</span>
+              </div>
+              <button class="btn btn--add-cart">Add to Cart</button>
+            </div>
+          </div>
+
+        </div>
+        <div class="product-grid__cta">
+          <a href="#" class="btn btn--secondary">View All Cycling →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════════
+         FEATURED PRODUCT — TRACKSMITH-STYLE BIG DISPLAY
+         Big product display + styling / usage information
+    ═══════════════════════════════════════════════════════════ -->
+    <section class="feature-display" id="featured">
+      <div class="feature-display__media">
+        <div class="feature-display__img feature-display__img--main">
+          <video class="feature-display__video" autoplay muted loop playsinline preload="auto">
+            <source src="assets/videos/Behind%20The%20Design%20Fast%20Silhouette%20-%20Nike%20Running%20(720p%2C%20h264).mp4" type="video/mp4" />
+          </video>
+        </div>
+        <div class="feature-display__img feature-display__img--detail"></div>
+      </div>
+      <div class="feature-display__content">
+        <p class="feature-display__eyebrow">Featured Drop</p>
+        <h2 class="feature-display__title">Eliot Race Pro<br /><em>Carbon Edition</em></h2>
+        <p class="feature-display__desc">
+          Designed with elite athletes, tested over 10,000 training miles.
+          The most responsive running shoe we've ever built.
+        </p>
+        <div class="feature-display__price-row">
+          <span class="feature-display__price">$189</span>
+          <span class="feature-display__edition">Limited Edition</span>
+        </div>
+
+        <!-- Styling / Usage Information (Tracksmith-inspired) -->
+        <div class="style-guide">
+          <h3 class="style-guide__title">How to Wear It</h3>
+          <div class="style-guide__tabs">
+            <button class="style-tab active" data-tab="race">Race Day</button>
+            <button class="style-tab" data-tab="train">Training</button>
+            <button class="style-tab" data-tab="casual">Casual</button>
+          </div>
+          <div class="style-guide__content">
+            <div class="style-panel active" id="tab-race">
+              <div class="style-outfit">
+                <div class="style-outfit__items">
+                  <div class="style-item">
+                    <div class="style-item__img style-item__img--shoe"></div>
+                    <p>Eliot Race Pro Carbon</p>
+                    <span>$189</span>
+                  </div>
+                  <div class="style-item">
+                    <div class="style-item__img style-item__img--short"></div>
+                    <p>Twilight Split Short</p>
+                    <span>$68</span>
+                  </div>
+                  <div class="style-item">
+                    <div class="style-item__img style-item__img--vest"></div>
+                    <p>Race Singlet</p>
+                    <span>$55</span>
+                  </div>
+                </div>
+                <p class="style-outfit__note">
+                  Built for the finish line. Carbon plate + responsive foam returns energy
+                  with every stride. Pair with minimal, aerodynamic apparel to shave seconds.
+                </p>
+                <button class="btn btn--secondary">Shop the Look</button>
+              </div>
+            </div>
+            <div class="style-panel" id="tab-train">
+              <div class="style-outfit">
+                <p class="style-outfit__note">
+                  Use these in tempo sessions, long runs up to 20 miles. The softer
+                  durometer foam is forgiving enough for daily training without sacrificing much energy return.
+                </p>
+                <button class="btn btn--secondary">Shop This Setup</button>
+              </div>
+            </div>
+            <div class="style-panel" id="tab-casual">
+              <div class="style-outfit">
+                <p class="style-outfit__note">
+                  The clean silhouette translates naturally to everyday wear. Wear with lightweight
+                  chinos or joggers and a minimal crew — this shoe does the talking.
+                </p>
+                <button class="btn btn--secondary">Shop Casually</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Technical Specs expandable -->
+        <div class="tech-specs">
+          <button class="tech-specs__toggle" id="specsToggle">
+            Technical Specifications <span class="tech-specs__arrow">↓</span>
+          </button>
+          <div class="tech-specs__body" id="specsBody">
+            <table class="tech-specs__table">
+              <tr><td>Upper</td><td>Engineered mesh with TPU overlays</td></tr>
+              <tr><td>Midsole</td><td>Dual-density PEBA foam + carbon plate</td></tr>
+              <tr><td>Outsole</td><td>Continental Rubber™ wet-grip</td></tr>
+              <tr><td>Stack Height</td><td>40mm heel / 36mm forefoot</td></tr>
+              <tr><td>Drop</td><td>4mm</td></tr>
+              <tr><td>Weight</td><td>198g (US 9)</td></tr>
+              <tr><td>Last</td><td>Standard / Available in wide</td></tr>
+            </table>
+          </div>
+        </div>
+
+        <div class="feature-display__cta">
+          <button class="btn btn--primary btn--large">Add to Cart</button>
+          <button class="btn btn--ghost">Save for Later ♡</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════════
+         PRODUCT COMPARISON — SPECIALIZED-STYLE
+    ═══════════════════════════════════════════════════════════ -->
+    <section class="compare-section" id="compare">
+      <div class="compare-section__header">
+        <p class="section-eyebrow">Find Your Match</p>
+        <h2 class="section-title">Compare Shoes</h2>
+        <p class="section-sub">Not sure which shoe is right for you? Compare side by side.</p>
+      </div>
+
+      <div class="compare-picker">
+        <div class="compare-slot" id="slot1">
+          <p class="compare-slot__hint">+ Select a shoe</p>
+          <div class="compare-slot__selected" style="display:none"></div>
+        </div>
+        <div class="compare-vs">VS</div>
+        <div class="compare-slot" id="slot2">
+          <p class="compare-slot__hint">+ Select a shoe</p>
+          <div class="compare-slot__selected" style="display:none"></div>
+        </div>
+        <div class="compare-vs">VS</div>
+        <div class="compare-slot" id="slot3">
+          <p class="compare-slot__hint">+ Select a shoe (optional)</p>
+          <div class="compare-slot__selected" style="display:none"></div>
+        </div>
+      </div>
+
+      <!-- Product selector cards for comparison -->
+      <div class="compare-chooser" id="compareChooser">
+        <p class="compare-chooser__title">Choose products to compare:</p>
+        <div class="compare-chooser__grid">
+          <div class="compare-choose-card" data-product="eliot">
+            <div class="compare-thumb compare-thumb--eliot"></div>
+            <p>Eliot Race Pro</p>
+            <span>$189</span>
+            <button class="btn btn--sm">Add</button>
+          </div>
+          <div class="compare-choose-card" data-product="harrier">
+            <div class="compare-thumb compare-thumb--harrier"></div>
+            <p>Harrier Trail</p>
+            <span>$165</span>
+            <button class="btn btn--sm">Add</button>
+          </div>
+          <div class="compare-choose-card" data-product="session">
+            <div class="compare-thumb compare-thumb--session"></div>
+            <p>Session Daily</p>
+            <span>$139</span>
+            <button class="btn btn--sm">Add</button>
+          </div>
+          <div class="compare-choose-card" data-product="cingino">
+            <div class="compare-thumb compare-thumb--cingino"></div>
+            <p>Cingino GTX Mid</p>
+            <span>$249</span>
+            <button class="btn btn--sm">Add</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Comparison table -->
+      <div class="compare-table-wrap" id="compareTableWrap">
+        <table class="compare-table">
+          <thead>
+            <tr>
+              <th class="compare-table__label-col">Spec</th>
+              <th id="compareCol1" class="compare-table__product-col">
+                <div class="compare-table__product-head compare-head--eliot">
+                  <div class="compare-table__product-img compare-img--eliot"></div>
+                  <p class="compare-table__product-name">Eliot Race Pro</p>
+                  <p class="compare-table__product-price">$189</p>
+                  <button class="compare-table__remove" data-slot="1">✕</button>
+                </div>
+              </th>
+              <th id="compareCol2" class="compare-table__product-col">
+                <div class="compare-table__product-head compare-head--harrier">
+                  <div class="compare-table__product-img compare-img--harrier"></div>
+                  <p class="compare-table__product-name">Harrier Trail</p>
+                  <p class="compare-table__product-price">$165</p>
+                  <button class="compare-table__remove" data-slot="2">✕</button>
+                </div>
+              </th>
+              <th id="compareCol3" class="compare-table__product-col">
+                <div class="compare-table__product-head compare-head--session">
+                  <div class="compare-table__product-img compare-img--session"></div>
+                  <p class="compare-table__product-name">Session Daily</p>
+                  <p class="compare-table__product-price">$139</p>
+                  <button class="compare-table__remove" data-slot="3">✕</button>
+                </div>
+              </th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="compare-row compare-row--group">
+              <td colspan="4">Performance</td>
+            </tr>
+            <tr class="compare-row">
+              <td class="compare-row__spec">Best For</td>
+              <td><span class="compare-chip compare-chip--best">Race Day</span></td>
+              <td><span class="compare-chip">Trail</span></td>
+              <td><span class="compare-chip">Daily Training</span></td>
+            </tr>
+            <tr class="compare-row">
+              <td class="compare-row__spec">Midsole</td>
+              <td>Carbon Plate + PEBA</td>
+              <td>EVA Foam Rocker</td>
+              <td>Dual-density EVA</td>
+            </tr>
+            <tr class="compare-row">
+              <td class="compare-row__spec">Stack Height</td>
+              <td>40mm / 36mm</td>
+              <td>32mm / 28mm</td>
+              <td>28mm / 24mm</td>
+            </tr>
+            <tr class="compare-row">
+              <td class="compare-row__spec">Drop</td>
+              <td>4mm</td>
+              <td>8mm</td>
+              <td>10mm</td>
+            </tr>
+            <tr class="compare-row">
+              <td class="compare-row__spec">Weight (US9)</td>
+              <td><strong>198g</strong></td>
+              <td>265g</td>
+              <td>285g</td>
+            </tr>
+            <tr class="compare-row compare-row--group">
+              <td colspan="4">Construction</td>
+            </tr>
+            <tr class="compare-row">
+              <td class="compare-row__spec">Upper</td>
+              <td>Engineered Mesh + TPU</td>
+              <td>Trail Mesh + Overlays</td>
+              <td>Knit Upper</td>
+            </tr>
+            <tr class="compare-row">
+              <td class="compare-row__spec">Outsole</td>
+              <td>Continental Rubber™</td>
+              <td>Vibram® Megagrip</td>
+              <td>Standard Rubber</td>
+            </tr>
+            <tr class="compare-row">
+              <td class="compare-row__spec">Waterproof</td>
+              <td>
+                <svg class="check-no" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+              </td>
+              <td>
+                <svg class="check-no" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+              </td>
+              <td>
+                <svg class="check-no" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+              </td>
+            </tr>
+            <tr class="compare-row compare-row--group">
+              <td colspan="4">Rating</td>
+            </tr>
+            <tr class="compare-row">
+              <td class="compare-row__spec">Cushion</td>
+              <td><div class="rating-bar"><div class="rating-fill" style="width:80%"></div></div></td>
+              <td><div class="rating-bar"><div class="rating-fill" style="width:55%"></div></div></td>
+              <td><div class="rating-bar"><div class="rating-fill" style="width:70%"></div></div></td>
+            </tr>
+            <tr class="compare-row">
+              <td class="compare-row__spec">Speed</td>
+              <td><div class="rating-bar"><div class="rating-fill rating-fill--accent" style="width:95%"></div></div></td>
+              <td><div class="rating-bar"><div class="rating-fill rating-fill--accent" style="width:60%"></div></div></td>
+              <td><div class="rating-bar"><div class="rating-fill rating-fill--accent" style="width:50%"></div></div></td>
+            </tr>
+            <tr class="compare-row">
+              <td class="compare-row__spec">Durability</td>
+              <td><div class="rating-bar"><div class="rating-fill rating-fill--warm" style="width:55%"></div></div></td>
+              <td><div class="rating-bar"><div class="rating-fill rating-fill--warm" style="width:90%"></div></div></td>
+              <td><div class="rating-bar"><div class="rating-fill rating-fill--warm" style="width:95%"></div></div></td>
+            </tr>
+            <tr class="compare-row compare-row--cta">
+              <td></td>
+              <td><button class="btn btn--primary btn--sm">Add to Cart</button></td>
+              <td><button class="btn btn--primary btn--sm">Add to Cart</button></td>
+              <td><button class="btn btn--primary btn--sm">Add to Cart</button></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════════
+         JOURNAL / EDITORIAL
+    ═══════════════════════════════════════════════════════════ -->
+    <section class="journal-section" id="journal">
+      <div class="journal-section__header">
+        <p class="section-eyebrow">The Journal</p>
+        <h2 class="section-title">Stories from the Field</h2>
+      </div>
+      <div class="journal-grid">
+        <article class="journal-card journal-card--large">
+          <div class="journal-card__img journal-card__img--1">
+            <div class="journal-card__overlay"></div>
+          </div>
+          <div class="journal-card__content">
+            <span class="journal-card__tag">Film</span>
+            <h3>A Year of Running: Commit to Consistency</h3>
+            <p>Returning to the same roads week after week, your senses come alive to the smallest shifts.</p>
+            <a href="#" class="btn btn--text">Watch Film →</a>
+          </div>
+        </article>
+        <article class="journal-card">
+          <div class="journal-card__img journal-card__img--2">
+            <div class="journal-card__overlay"></div>
+          </div>
+          <div class="journal-card__content">
+            <span class="journal-card__tag">Gear Guide</span>
+            <h3>Spring '26 Style Guide</h3>
+            <p>Thoughtful layering systems and durable essentials in an airy palette.</p>
+            <a href="#" class="btn btn--text">View Lookbook →</a>
+          </div>
+        </article>
+        <article class="journal-card">
+          <div class="journal-card__img journal-card__img--3">
+            <div class="journal-card__overlay"></div>
+          </div>
+          <div class="journal-card__content">
+            <span class="journal-card__tag">Expedition</span>
+            <h3>Alpine Routes: The Dolomites in Four Days</h3>
+            <p>A route that demands everything — and gives back more.</p>
+            <a href="#" class="btn btn--text">Read Story →</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════════
+         BRAND ETHOS STRIP (Aether-style minimal statement)
+    ═══════════════════════════════════════════════════════════ -->
+    <section class="ethos-section">
+      <div class="ethos-section__inner">
+        <p class="ethos-marquee" aria-hidden="true">
+          <span>Performance Without Compromise</span>
+          <span>⬡</span>
+          <span>Built for the Long Game</span>
+          <span>⬡</span>
+          <span>Technical &amp; Beautiful</span>
+          <span>⬡</span>
+          <span>Performance Without Compromise</span>
+          <span>⬡</span>
+          <span>Built for the Long Game</span>
+          <span>⬡</span>
+          <span>Technical &amp; Beautiful</span>
+          <span>⬡</span>
+        </p>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════════
+         NEWSLETTER / CTA SECTION
+    ═══════════════════════════════════════════════════════════ -->
+    <section class="newsletter">
+      <div class="newsletter__inner">
+        <p class="section-eyebrow">Stay in the Loop</p>
+        <h2 class="newsletter__title">Join the Insider List</h2>
+        <p class="newsletter__sub">Early access to drops, exclusive content, and 15% off your first order.</p>
+        <form class="newsletter__form" id="newsletterForm">
+          <input type="email" placeholder="your@email.com" class="newsletter__input" required autocomplete="email" />
+          <button type="submit" class="btn btn--primary">Subscribe</button>
+        </form>
+        <p class="newsletter__legal">No spam. Unsubscribe anytime. <a href="#">Privacy Policy</a></p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       FOOTER
+  ═══════════════════════════════════════════════════════════ -->
+  <footer class="footer">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <span class="nav__logo-mark">⬡</span>
+        <span class="footer__brand-name">APEX SPORT</span>
+        <p class="footer__tagline">Performance gear for every discipline.</p>
+        <div class="footer__socials">
+          <a href="#" aria-label="Instagram">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+          </a>
+          <a href="#" aria-label="Facebook">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          </a>
+          <a href="#" aria-label="YouTube">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 0 0-1.95 1.96A29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58A2.78 2.78 0 0 0 3.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.95A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" fill="currentColor" stroke="none"/></svg>
+          </a>
+          <a href="#" aria-label="Strava">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M15.387 17.944l-2.089-4.116h-3.065L15.387 24l5.15-10.172h-3.066m-7.008-5.599l2.836 5.598h4.172L10.463 0l-7 13.828h4.172"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="footer__cols">
+        <div class="footer__col">
+          <h4>Shop</h4>
+          <ul>
+            <li><a href="#">Running</a></li>
+            <li><a href="#">Hiking</a></li>
+            <li><a href="#">Cycling</a></li>
+            <li><a href="#">New Arrivals</a></li>
+            <li><a href="#">Sale</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Sustainability</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Press</a></li>
+            <li><a href="#">Find a Store</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4>Support</h4>
+          <ul>
+            <li><a href="#">FAQ</a></li>
+            <li><a href="#">Shipping &amp; Returns</a></li>
+            <li><a href="#">Size Guide</a></li>
+            <li><a href="#">Warranty</a></li>
+            <li><a href="#">Contact Us</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p>© 2026 Apex Sport, Inc. All rights reserved.</p>
+      <div class="footer__legal-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Use</a>
+        <a href="#">Cookie Policy</a>
+      </div>
+      <div class="footer__payments">
+        <span>Visa</span><span>Mastercard</span><span>Amex</span><span>PayPal</span><span>Apple Pay</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Quick View Modal -->
+  <div class="modal" id="quickViewModal" role="dialog" aria-modal="true" aria-label="Quick View">
+    <div class="modal__overlay" id="modalOverlay"></div>
+    <div class="modal__content">
+      <button class="modal__close" id="modalClose">✕</button>
+      <div class="modal__img-wrap">
+        <div class="modal__img" id="modalImg"></div>
+      </div>
+      <div class="modal__details">
+        <p class="modal__sport" id="modalSport"></p>
+        <h3 class="modal__name" id="modalName"></h3>
+        <p class="modal__price" id="modalPrice"></p>
+        <div class="modal__sizes" id="modalSizes"></div>
+        <button class="btn btn--primary btn--full" id="modalAddCart">Add to Cart</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast notification -->
+  <div class="toast" id="toast"></div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
